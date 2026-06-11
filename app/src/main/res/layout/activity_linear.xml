@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button
+            style="@style/nus_btn_linear"
+            android:text="@string/visit_nus"
+            android:background="@color/pastel_yellow" />
+
+        <Button
+            style="@style/nus_btn_linear"
+            android:text="@string/locate_nus"
+            android:background="@color/pastel_green"/>
+    </LinearLayout>
+
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button
+            style="@style/nus_btn_linear"
+            android:text="@string/call_nus"
+            android:background="@color/pastel_purple" />
+
+        <Button
+            style="@style/nus_btn_linear"
+            android:text="@string/email_nus"
+            android:background="@color/pastel_pink"/>
+    </LinearLayout>
+</LinearLayout>
